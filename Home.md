@@ -1,1 +1,1 @@
-Maiskolben Hilfeseiten
+Maiskolben Hilfeseiten zu Erweiterungen, Reparatur, etc.
