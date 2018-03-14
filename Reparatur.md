@@ -10,6 +10,6 @@ Trotz aller Sicherheitsmechanismen, die eingebaut sind, kann es bei einem ungün
 
 Q2 ist ein Doppel-P-Mosfet, Bauart APM4953, ersatzweise auch ähnliche Typen, etwa AO4801.
 
-Sollte an Q1 ein defekt auftreten, kann dieser wahlweise durch einen NPN-Transistor (etwa 2SC945) oder N-Kanal Mosfet (etwa AO3400) ersetzt werden.
+Sollte an Q1 ein Defekt auftreten, kann dieser wahlweise durch einen NPN-Transistor (etwa 2SC945) oder N-Kanal Mosfet (etwa AO3400) ersetzt werden.
 
 Bitte vor Inbetriebnahme die Funktion überprüfen, andernfalls kann es bei Fehlfunktion zu einer Überhitzung der Spitze kommen.
